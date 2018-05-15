@@ -12,9 +12,11 @@ message structure.
 "command":"cmd", // if command is get, it stops here. 
 "value": "value"
 "token" : "value"
-}> 
+}
+> 
 ex. 
-> {
+>
+{
 "set-get":"set",
 "command":"Battery",
 "type": "ION",
@@ -22,15 +24,17 @@ ex.
 "goHomeLevel": 1100,
 "version" : 1.0,
 "token": "1235234"
-}> 
+}
+> 
 
 response is sent on /devicename/command/repsonse
-
-> {
+> 
+{
 "token":"1235234",
 "command":"Battery", 
 "response": true/false
-}> 
+}
+> 
 
 
 
